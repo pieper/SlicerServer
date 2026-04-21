@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Placeholder icon: a bowing robot with the 3D Slicer mark for a face,
+       balancing a foamy beer on a tray. Replace with polished artwork before
+       first release. -->
+
+  <defs>
+    <linearGradient id="metalLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#edf0f3"/>
+      <stop offset="0.55" stop-color="#b8bec4"/>
+      <stop offset="1" stop-color="#7a8088"/>
+    </linearGradient>
+    <linearGradient id="metalDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9aa0a6"/>
+      <stop offset="1" stop-color="#4a4e54"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ─── Robot body ─── -->
+
+  <!-- Feet -->
+  <rect x="16" y="114" width="24" height="8" rx="2"
+        fill="url(#metalDark)" stroke="#000" stroke-width="1"/>
+  <rect x="52" y="114" width="24" height="8" rx="2"
+        fill="url(#metalDark)" stroke="#000" stroke-width="1"/>
+
+  <!-- Legs (cylindrical segments) -->
+  <rect x="22" y="78" width="14" height="38" rx="3"
+        fill="url(#metalLight)" stroke="#000" stroke-width="1"/>
+  <rect x="56" y="78" width="14" height="38" rx="3"
+        fill="url(#metalLight)" stroke="#000" stroke-width="1"/>
+  <!-- Knee joints -->
+  <circle cx="29" cy="97" r="3" fill="#5a5e64" stroke="#000" stroke-width="0.8"/>
+  <circle cx="63" cy="97" r="3" fill="#5a5e64" stroke="#000" stroke-width="0.8"/>
+
+  <!-- Torso: trapezoid, leaning forward-left (bowing) -->
+  <path d="M 20 82 L 30 62 L 60 58 L 72 82 Z"
+        fill="url(#metalLight)" stroke="#000" stroke-width="1.4"/>
+  <!-- Chest panel (dark inset) -->
+  <rect x="36" y="64" width="24" height="14" rx="2"
+        fill="#20232a" stroke="#000" stroke-width="1"/>
+  <!-- Chest indicator lights -->
+  <circle cx="42" cy="71" r="2" fill="#ee3128" stroke="#5a0814" stroke-width="0.5"/>
+  <circle cx="48" cy="71" r="2" fill="#129a68" stroke="#054a30" stroke-width="0.5"/>
+  <circle cx="54" cy="71" r="2" fill="#f7bf21" stroke="#6a5a00" stroke-width="0.5"/>
+
+  <!-- Left arm (tucked behind, bowing posture) -->
+  <circle cx="30" cy="64" r="4.5" fill="url(#metalDark)" stroke="#000" stroke-width="1"/>
+  <path d="M 30 68 Q 18 80 22 94"
+        fill="none" stroke="url(#metalLight)" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="22" cy="94" r="3.2" fill="#5a5e64" stroke="#000" stroke-width="0.9"/>
+  <circle cx="25" cy="102" r="4.5" fill="url(#metalLight)" stroke="#000" stroke-width="1"/>
+
+  <!-- Right arm (raised, segmented: shoulder → elbow → forearm → hand on tray) -->
+  <circle cx="58" cy="60" r="4.5" fill="url(#metalDark)" stroke="#000" stroke-width="1"/>
+  <path d="M 58 60 L 68 50"
+        fill="none" stroke="url(#metalLight)" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="68" cy="50" r="3.5" fill="#5a5e64" stroke="#000" stroke-width="0.9"/>
+  <path d="M 68 50 L 78 46"
+        fill="none" stroke="url(#metalLight)" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="79" cy="45" r="4.5" fill="url(#metalLight)" stroke="#000" stroke-width="1"/>
+
+  <!-- Neck -->
+  <rect x="38" y="54" width="14" height="6"
+        fill="url(#metalDark)" stroke="#000" stroke-width="1"/>
+  <rect x="38" y="55.5" width="14" height="1.5" fill="#2a2e34"/>
+
+  <!-- ─── Robot head ─── -->
+  <!-- Head (rounded metal square) -->
+  <rect x="24" y="22" width="32" height="32" rx="4"
+        fill="url(#metalLight)" stroke="#000" stroke-width="1.4"/>
+  <!-- Top highlight -->
+  <rect x="26" y="24" width="28" height="5" rx="2.5"
+        fill="#ffffff" opacity="0.45"/>
+  <!-- Corner rivets -->
+  <circle cx="27" cy="25" r="1.1" fill="#4a4e54"/>
+  <circle cx="53" cy="25" r="1.1" fill="#4a4e54"/>
+  <circle cx="27" cy="51" r="1.1" fill="#4a4e54"/>
+  <circle cx="53" cy="51" r="1.1" fill="#4a4e54"/>
+
+  <!-- Antenna -->
+  <line x1="40" y1="22" x2="40" y2="12"
+        stroke="#2a2e34" stroke-width="1.4" stroke-linecap="round"/>
+  <circle cx="40" cy="10.5" r="2.3" fill="#ee3128" stroke="#000" stroke-width="0.6"/>
+  <circle cx="39.3" cy="9.7" r="0.7" fill="#ffbaba" opacity="0.9"/>
+
+  <!-- Face "screen" (dark backdrop so the Slicer colors pop) -->
+  <rect x="28" y="28" width="24" height="22" rx="1.5"
+        fill="#12131a" stroke="#000" stroke-width="1"/>
+
+  <!-- Slicer mark — 6-square staircase (official colors) -->
+  <!-- Layout:  Y . .                       -->
+  <!--          G O .                       -->
+  <!--          R D B                       -->
+  <rect x="29.5" y="28.5"  width="7" height="7" fill="#F7BF21" stroke="#000" stroke-width="0.45"/>
+  <rect x="29.5" y="35.5"  width="7" height="7" fill="#129A68" stroke="#000" stroke-width="0.45"/>
+  <rect x="36.5" y="35.5"  width="7" height="7" fill="#F26B31" stroke="#000" stroke-width="0.45"/>
+  <rect x="29.5" y="42.5"  width="7" height="7" fill="#EE3128" stroke="#000" stroke-width="0.45"/>
+  <rect x="36.5" y="42.5"  width="7" height="7" fill="#CF582C" stroke="#000" stroke-width="0.45"/>
+  <rect x="43.5" y="42.5"  width="7" height="7" fill="#1F65B0" stroke="#000" stroke-width="0.45"/>
+
+  <!-- ─── Tray ─── -->
+  <g id="tray">
+    <ellipse cx="97" cy="48" rx="28" ry="5.4"
+             fill="#7a5a2a" stroke="#000" stroke-width="1.4"/>
+    <ellipse cx="97" cy="46" rx="28" ry="5.4"
+             fill="#c49a5c" stroke="#000" stroke-width="1.4"/>
+    <path d="M 71 43 Q 97 38 123 43"
+          fill="none" stroke="#ffe7b8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- ─── Beer mug ─── -->
+  <g transform="translate(82,6)">
+    <rect x="0" y="10" width="24" height="32" rx="2"
+          fill="#e8b850" stroke="#3d2608" stroke-width="1.8"/>
+    <path d="M 24 16 C 38 16, 38 38, 24 38"
+          fill="none" stroke="#3d2608" stroke-width="2.4"/>
+    <ellipse cx="12" cy="10" rx="14" ry="5.5"
+             fill="#ffffff" stroke="#3d2608" stroke-width="1.8"/>
+    <circle cx="5"   cy="7"   r="3"   fill="#ffffff" stroke="#3d2608" stroke-width="1.2"/>
+    <circle cx="13"  cy="4.5" r="3.2" fill="#ffffff" stroke="#3d2608" stroke-width="1.2"/>
+    <circle cx="20"  cy="7"   r="2.8" fill="#ffffff" stroke="#3d2608" stroke-width="1.2"/>
+    <line x1="4.5" y1="16" x2="4.5" y2="38"
+          stroke="#ffe7a8" stroke-width="2" stroke-linecap="round"/>
+    <line x1="3" y1="26" x2="21" y2="26"
+          stroke="#f4cf78" stroke-width="1" stroke-linecap="round" opacity="0.7"/>
+  </g>
+</svg>

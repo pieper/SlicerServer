@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>SlicerServer — Four-up</title>
+<link rel="stylesheet" href="fourup.css"/>
+</head>
+<body>
+<header>
+  <strong>SlicerServer · Four-up</strong>
+  <span id="status" class="status">idle</span>
+  <span class="spacer"></span>
+  <span class="hint">slices: shift+move or L-drag = crosshair · R-drag = window/level · wheel = scroll ·· 3D: L-drag = orbit · shift+L-drag = pan · R-drag = zoom</span>
+</header>
+<div class="grid">
+  <div class="cell" data-kind="slice" data-view="red">
+    <div class="cell-body">
+      <img class="viewport" draggable="false"/>
+      <div class="label">Red — Axial</div>
+    </div>
+    <div class="cell-foot">
+      <input type="range" class="offset" step="0.1"/>
+      <span class="offset-val">—</span>
+    </div>
+  </div>
+  <div class="cell" data-kind="slice" data-view="yellow">
+    <div class="cell-body">
+      <img class="viewport" draggable="false"/>
+      <div class="label">Yellow — Sagittal</div>
+    </div>
+    <div class="cell-foot">
+      <input type="range" class="offset" step="0.1"/>
+      <span class="offset-val">—</span>
+    </div>
+  </div>
+  <div class="cell" data-kind="slice" data-view="green">
+    <div class="cell-body">
+      <img class="viewport" draggable="false"/>
+      <div class="label">Green — Coronal</div>
+    </div>
+    <div class="cell-foot">
+      <input type="range" class="offset" step="0.1"/>
+      <span class="offset-val">—</span>
+    </div>
+  </div>
+  <div class="cell" data-kind="threed">
+    <div class="cell-body">
+      <img class="viewport" draggable="false"/>
+      <div class="label">3D</div>
+    </div>
+    <div class="cell-foot">
+      <button class="reset" type="button" title="Re-center the 3D camera">Reset view</button>
+      <span class="hint3d">drag = orbit · shift+drag = pan</span>
+    </div>
+  </div>
+</div>
+<script type="module" src="fourup.js"></script>
+</body>
+</html>

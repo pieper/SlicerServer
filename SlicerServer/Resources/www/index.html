@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>SlicerServer — Module Explorer</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header>
+  <strong>SlicerServer</strong>
+  <span id="status" class="status">idle</span>
+  <span class="spacer"></span>
+  <span class="hint">localhost:2016</span>
+</header>
+<main>
+  <nav id="left">
+    <input id="modulesFilter" placeholder="Filter…" autocomplete="off"/>
+    <h3>System</h3>
+    <ul id="systemList"></ul>
+    <h3>Modules</h3>
+    <ul id="modulesList"></ul>
+  </nav>
+  <section id="right">
+    <div id="breadcrumb" class="breadcrumb"></div>
+    <div id="methods" class="methods"></div>
+    <div id="form" class="form"></div>
+    <div id="response" class="response"></div>
+  </section>
+</main>
+<script type="module" src="mrml-combo.js"></script>
+<script type="module" src="schema-form.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
